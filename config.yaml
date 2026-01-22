@@ -1,0 +1,12 @@
+﻿loki:
+  url: "http://172.16.52.43:3100"
+  timeout: 30s
+  max_retries: 3
+  excluded_jobs:
+    - varlogs
+    - syslog
+
+server:
+  name: "Loki MCP Server"
+  version: "1.0.0"
+  description: "MCP server for querying Loki logs using LogQL"
